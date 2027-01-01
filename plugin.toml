@@ -1,0 +1,8 @@
+schema = 1
+id = "wakatime"
+name = "WakaTime"
+version = "0.1.0"
+description = "Today's coding time and the state of your WakaTime connection."
+icon = "clock"
+host = "host.luau"
+styles = ["widget.css"]

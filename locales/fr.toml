@@ -1,0 +1,33 @@
+[manifest]
+description = "Temps de code du jour et état de la connexion à WakaTime."
+
+[duration]
+under_a_minute = "< 1 min"
+minutes = "{m} min"
+hours = "{h} h {mm}"
+
+[card]
+connection = "Connexion"
+connected = "Connecté"
+checking = "Vérification…"
+last_sent = "Dernier envoi"
+sent_at = "{day}/{month} à {time}"
+never = "jamais"
+today = "Aujourd’hui"
+projects = "Projets"
+editors = "Éditeurs"
+dashboard = "Ouvrir le tableau de bord"
+refresh = "Actualiser"
+
+[problem]
+not_installed = "WakaTime n’est pas installé"
+bad_key = "Clé API absente ou refusée"
+unreachable = "WakaTime injoignable"
+backoff = "En pause après des erreurs"
+timed_out = "Pas de réponse"
+unreadable = "Réponse illisible"
+failed = "Erreur {code} de wakatime-cli"
+
+[help]
+install = "Installer une extension WakaTime"
+get_key = "Récupérer ta clé API pour ~/.wakatime.cfg"

@@ -1,0 +1,33 @@
+[manifest]
+description = "Today's coding time and the state of your WakaTime connection."
+
+[duration]
+under_a_minute = "< 1 min"
+minutes = "{m} min"
+hours = "{h}h {mm}m"
+
+[card]
+connection = "Connection"
+connected = "Connected"
+checking = "Checking…"
+last_sent = "Last sent"
+sent_at = "{year}-{month}-{day} {time}"
+never = "never"
+today = "Today"
+projects = "Projects"
+editors = "Editors"
+dashboard = "Open dashboard"
+refresh = "Refresh"
+
+[problem]
+not_installed = "WakaTime isn't installed"
+bad_key = "API key missing or refused"
+unreachable = "Can't reach WakaTime"
+backoff = "Paused after errors"
+timed_out = "No answer"
+unreadable = "Unreadable answer"
+failed = "wakatime-cli error {code}"
+
+[help]
+install = "Install a WakaTime plugin"
+get_key = "Get your API key for ~/.wakatime.cfg"
